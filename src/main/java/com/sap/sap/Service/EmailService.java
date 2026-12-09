@@ -90,7 +90,10 @@ public class EmailService {
                         
                         <!-- LOGO (usando imagem inline do anexo) -->
                         <div style="text-align:center; margin-bottom:20px;">
-                            <img src="cid:logoImage" width="120"/>
+                            <img src="https://sap-wtyb.onrender.com/img/logo.png"
+                                alt="Portal do Cidadão"
+                                width="120"
+                                style="display:block; width:120px; height:auto; border:0;"/>
                             <h3 style="color:#0066CC; margin-top:10px;">Portal do Cidadão</h3>
                         </div>
 
@@ -198,7 +201,10 @@ public class EmailService {
                     <div style="max-width:600px; margin:20px auto; background:white; padding:25px; border-radius:10px;">
                         
                         <div style="text-align:center; margin-bottom:20px;">
-                            <img src="cid:logoImage" width="120"/>
+                            <img src="https://sap-wtyb.onrender.com/img/logo.png"
+                                alt="Portal do Cidadão"
+                                width="120"
+                                style="display:block; width:120px; height:auto; border:0;"/>
                             <h3 style="color:#0066CC; margin-top:10px;">Portal do Cidadão</h3>
                         </div>
                         
